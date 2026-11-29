@@ -4,7 +4,7 @@
 
 💻 Tenho interesse na área de tecnologia e desenvolvimento de software, buscando constantemente aprender novas ferramentas, aprimorar minhas habilidades e desenvolver projetos.
 
-## 🚀 Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
 - Linguagens: JavaScript, C++, C# e SQL.
 - Desenvolvimento Web: HTML e React.
@@ -21,7 +21,7 @@ Ao longo da minha formação, desenvolvi projetos envolvendo:
 - Criação de aplicativos mobile.
 - Modelagem e desenvolvimento de bancos de dados com SQL.
 
-## 🌱 Atualmente
+## Atualmente
 
 - Aprimorando meus conhecimentos em programação.
 - Explorando novas tecnologias.
