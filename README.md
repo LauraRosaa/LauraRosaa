@@ -6,12 +6,21 @@
 
 ## 🚀 Tecnologias e ferramentas
 
-Tenho conhecimentos e experiências acadêmicas com:
+Conhecimentos e experiências acadêmicas:
 
-Linguagens: JavaScript, C++ e C#
-Desenvolvimento Web: HTML
-Desenvolvimento Desktop: WPF (Windows Presentation Foundation)
-Banco de Dados: SQL
+JavaScript, C++, C# e SQL.
+HTML e desenvolvimento de páginas web.
+Aplicações desktop com WPF.
+Banco de dados com SQL e MySQL.
+
+Tecnologias com as quais já tive contato:
+
+Node.js
+React
+React Native
+Expo
+React Router
+Vite
 
 ## 📂 Projetos
 
