@@ -8,12 +8,10 @@
 
 Tenho conhecimentos e experiências acadêmicas com:
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/>
-
+Linguagens: JavaScript, C++ e C#
+Desenvolvimento Web: HTML
+Desenvolvimento Desktop: WPF (Windows Presentation Foundation)
+Banco de Dados: SQL
 
 ## 📂 Projetos
 
