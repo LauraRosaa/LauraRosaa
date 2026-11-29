@@ -6,11 +6,11 @@
 
 ## 🚀 Tecnologias e ferramentas
 
-Linguagens: JavaScript, C++, C# e SQL.
-Desenvolvimento Web: HTML e React.
-Desenvolvimento Mobile: React Native e Expo.
-Desenvolvimento Desktop: C# e WPF.
-Banco de Dados: SQL e MySQL.
+- Linguagens: JavaScript, C++, C# e SQL.
+- Desenvolvimento Web: HTML e React.
+- Desenvolvimento Mobile: React Native e Expo.
+- Desenvolvimento Desktop: C# e WPF.
+- Banco de Dados: SQL e MySQL.
 
 ## 📂 Projetos
 
