@@ -1,16 +1,37 @@
-## Hi there 👋
+# Olá! 👋 Eu sou estudante de Desenvolvimento de Sistemas
 
-<!--
-**LauraRosaa/LauraRosaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Atualmente, estou cursando o Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas.
 
-Here are some ideas to get you started:
+💻 Tenho interesse na área de tecnologia e desenvolvimento de software, buscando constantemente aprender novas ferramentas, aprimorar minhas habilidades e desenvolver projetos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias e ferramentas
+
+Tenho conhecimentos e experiências acadêmicas com:
+
+- **Linguagens:** JavaScript, C++ e C#
+- **Desenvolvimento Web:** HTML
+- **Desenvolvimento Desktop:** WPF (Windows Presentation Foundation)
+- **Banco de Dados:** SQL
+
+## 📂 Projetos
+
+Ao longo da minha formação, desenvolvi projetos envolvendo:
+
+- Páginas e projetos utilizando HTML.
+- Aplicações desktop com C# e WPF.
+- Modelagem e desenvolvimento de bancos de dados com SQL.
+
+## 🌱 Atualmente
+
+- Aprimorando meus conhecimentos em programação.
+- Explorando novas tecnologias.
+- Desenvolvendo projetos para colocar meus conhecimentos em prática.
+
+## 📫 Contato
+
+- **LinkedIn:** www.linkedin.com/in/laura-silva-3aa31a398
+- **GitHub:** [@LauraRosaa](https://github.com/LauraRosaa)
+
+---
+
+⭐ Obrigado por visitar meu perfil! 
